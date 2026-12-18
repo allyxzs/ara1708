@@ -1,0 +1,7 @@
+{
+  "measurements": [
+    {"name": "Road A", "inseam_mm": 840, "saddle_height_mm": 742, "saddle_setback_mm": 62, "reach_mm": 385, "stack_mm": 565, "crank_mm": 172.5, "knee_angle_deg": 32, "comfort": 9},
+    {"name": "Road B low", "inseam_mm": 840, "saddle_height_mm": 712, "saddle_setback_mm": 55, "reach_mm": 395, "stack_mm": 555, "crank_mm": 172.5, "knee_angle_deg": 42, "comfort": 6},
+    {"name": "Gravel C", "inseam_mm": 840, "saddle_height_mm": 738, "saddle_setback_mm": 68, "reach_mm": 375, "stack_mm": 580, "crank_mm": 170, "knee_angle_deg": 30, "comfort": 8}
+  ]
+}
